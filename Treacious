@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bloom in Solace</title>
+    <style>
+        body {
+            background-color: #fff9e6;
+            font-family: Georgia, serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #883841;
+        }
+
+        p {
+            color: #5e6624;
+            font-size: 18px;
+        }
+
+        .button {
+            background-color: #c39961;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Bloom in Solace</h1>
+    <h3>Made with Hands, Meant for Hearts.</h3>
+
+    <p>
+        Handmade floral crafts made from fuzzy wires, satin ribbons,
+        beads, charms, and crochet yarn.
+    </p>
+
+    <br>
+
+    <a href="https://instagram.com/YOURUSERNAME" class="button">
+        Order via Instagram
+    </a>
+
+</body>
+</html>
